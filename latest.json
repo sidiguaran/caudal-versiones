@@ -1,7 +1,7 @@
 {
-  "name": "1.8",
-  "code": 10,
-  "notes": "- Actualizaciones desde la app: cuando haya una versión nueva te avisa y se instala con un toque\n- Si una cuenta se desactiva, la app lo detecta y deja de dar acceso\n- Mejoras en la conexión con la nube",
-  "apk": "apk/Caudal-1.8.apk",
+  "name": "1.9",
+  "code": 11,
+  "notes": "• Nueva sección San (en Inicio): anota la cuota, cuántas son y cuándo te entregan.\n• Ve cuánto llevas pagado, cuánto falta y lo que se queda quien organiza.\n• Avisos el día antes y el día de cada cuota, y el día de la entrega.",
+  "apk": "apk/Caudal-1.9.apk",
   "date": "2026-12-17"
 }
