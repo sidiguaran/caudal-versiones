@@ -1,0 +1,7 @@
+{
+  "name": "1.8",
+  "code": 10,
+  "notes": "- Actualizaciones desde la app: cuando haya una versión nueva te avisa y se instala con un toque\n- Si una cuenta se desactiva, la app lo detecta y deja de dar acceso\n- Mejoras en la conexión con la nube",
+  "apk": "apk/Caudal-1.8.apk",
+  "date": "2026-12-17"
+}
